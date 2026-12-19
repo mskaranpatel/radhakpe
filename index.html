@@ -369,6 +369,15 @@
 </head>
 
 <body>
+    <audio id="bg-music" loop>
+  <source src="relaxing music mp3.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  document.addEventListener('click', function() {
+    document.getElementById('bg-music').play();
+  }, { once: true });
+</script>
 
     <!-- HEADER -->
     <header>
